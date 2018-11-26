@@ -24,3 +24,9 @@ We use deep learning framework to learn non-linear transformations from differen
 Unlike linear discriminant analysis, we do not need class information to learn these representations, and we show that this model can be trained for complex data using mini-batches.
 Using synthetic data experiments, we show that dMCCA can effectively recover the common signal across the different modalities corrupted by multiplicative and additive noise. We also analyze the sensitivity of our model to recover the correlated components with respect to mini-batch size and dimension of the embeddings.
 Performance evaluation on noisy handwritten datasets shows that our model outperforms other CCA-based approaches and is comparable to deep neural network models trained end-to-end on this dataset.
+
+**CCA**  
+
+CCA finds the projection space that maximizes the correlation between two datasets. The mathematical formulation is given below:  
+
+![alt text](https://drive.google.com/file/d/uc?id=11pF0zC11dAEOiybHmMDBYUPV7JiSy9C3 "CCA")
