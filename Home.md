@@ -6,6 +6,8 @@
     ii. [CCA](#cca)  
     iii. [CCA for multiple datasets](#gcca)  
 2. [Proposed method: Deep MCCA](#dmcca)  
+    i. [Formulation](#formulation)  
+    ii. [Algorithm](#algo)  
 2. [Peformance Evaluatation : Affinity measures](#aff)  
 3. [Synthetic data experiments](#synth)  
     i. [Data generation](#gendata)  
@@ -49,10 +51,10 @@ Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 
 ![drawing](https://docs.google.com/drawings/d/1vn5ZVGcK6NFtNPUuWeo1O11g8p_UhwPe6UasKOwJStk/export/png)
 
-**Deep MCCA formulation**  
+**Deep MCCA formulation** <a name="formulation"></a>  
 
 ![alt text](https://drive.google.com/uc?id=16jcHIfdnM_pwa4jlgqZCrnkOvthan0k- "CCA")
 
-**dMCCA Algorithm**  
+**dMCCA Algorithm** <a name="algo"></a>  
 
 ![alt text](https://drive.google.com/uc?id=1sZ9Sf5-tmhuHJC4seLCGv4ggGXNLOLPX "CCA")
