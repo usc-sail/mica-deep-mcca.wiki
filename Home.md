@@ -5,7 +5,7 @@
     i. [Summary](#summary)  
     ii. [CCA](#cca)  
     iii. [CCA for multiple datasets](#gcca)  
-2. [Proposed method: Deep MCCA](#dMCCA)  
+2. [Proposed method: Deep MCCA](#dmcca)  
 2. [Peformance Evaluatation : Affinity measures](#aff)  
 3. [Synthetic data experiments](#synth)  
     i. [Data generation](#gendata)  
@@ -37,3 +37,10 @@ CCA finds the projection space that maximizes the correlation between two datase
 **CCA for more than two datasets: Generalized CCA (GCCA) and Multiset CCA (MCCA)** <a name="gcca"></a>  
 
 ![alt text](https://drive.google.com/uc?id=1ugz2QR-TU7g5ptTpuEmIipWmqXQsBv5l "CCA")
+
+
+Proposed method : Deep Multiset CCA <a name="dmcca"></a>
+----------
+
+![alt text](https://drive.google.com/uc?id=1TBY-2uqvydMEpvMboRQdHAOnbsyWAc4v "CCA")
+
