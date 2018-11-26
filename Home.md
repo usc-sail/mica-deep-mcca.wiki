@@ -49,4 +49,6 @@ Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 
 ![drawing](https://docs.google.com/drawings/d/1vn5ZVGcK6NFtNPUuWeo1O11g8p_UhwPe6UasKOwJStk/export/png)
 
-https://drive.google.com/file/d/1ZCTGrt1aJnoXTI1eTtERGipmaMEIdTr8/view?usp=sharing
+**Deep MCCA formulation**  
+
+![alt text](https://drive.google.com/uc?id=16jcHIfdnM_pwa4jlgqZCrnkOvthan0k- "CCA")
