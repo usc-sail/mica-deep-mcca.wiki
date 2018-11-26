@@ -52,3 +52,7 @@ Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 **Deep MCCA formulation**  
 
 ![alt text](https://drive.google.com/uc?id=16jcHIfdnM_pwa4jlgqZCrnkOvthan0k- "CCA")
+
+**dMCCA Algorithm**  
+
+![alt text](https://drive.google.com/uc?id=1sZ9Sf5-tmhuHJC4seLCGv4ggGXNLOLPX "CCA")
