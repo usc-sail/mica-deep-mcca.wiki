@@ -64,3 +64,12 @@ Performance Evaluation : Affinity measures <a name="aff"></a>
 ----------
 
 ![drawing](https://docs.google.com/drawings/d/1rG4zJp5uv7Vi62O7_Yo-3bNR50K0uDTjkV6wP1cLMjM/export/png)
+
+Synthetic data experiments <a name="synth"></a>  
+----------
+
+In order to evaluate that dMCCA is learning highly correlated components, we generate synthetic observations where the number of common signal components across the different modalities is known. Because the source signal is given, we can build a supervised deep learning model to reconstruct the source signal which provides an empirical upper-bound of performance in our experiments.
+
+**Data generation **<a name="gendata"></a>    
+
+![drawing](https://docs.google.com/drawings/d/16PSmCaMi29Yu0otdckF-trdBu50GKMUap4MB_5sSqHE/export/png)
