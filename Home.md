@@ -2,6 +2,9 @@
 
 #### Table of contents
 1. [Introduction to CCA, GCCA and MCCA](#intro)  
+    i. [Summary](#summary)  
+    i. [CCA](#cca)  
+    i. [CCA for multiple datasets](#gcca)  
 2. [Proposed method: Deep MCCA](#dMCCA)  
 2. [Peformance Evaluatation : Affinity measures](#aff)  
 3. [Synthetic data experiments](#synth)  
@@ -17,7 +20,7 @@
 
 Introduction - Canonical correlation variants : CCA, GCCA and MCCA <a name="intro"></a>
 ----------
-**Summary**  
+**Summary** <a name="summary"></a>  
 
 We propose Deep Multiset Canonical Correlation Analysis (dMCCA) as an extension to representation learning using CCA when the underlying signal is observed across multiple (more than two) modalities. 
 We use deep learning framework to learn non-linear transformations from different modalities to a shared subspace such that the representations maximize the ratio of between- and within-modality covariance of the observations. 
@@ -25,12 +28,12 @@ Unlike linear discriminant analysis, we do not need class information to learn t
 Using synthetic data experiments, we show that dMCCA can effectively recover the common signal across the different modalities corrupted by multiplicative and additive noise. We also analyze the sensitivity of our model to recover the correlated components with respect to mini-batch size and dimension of the embeddings.
 Performance evaluation on noisy handwritten datasets shows that our model outperforms other CCA-based approaches and is comparable to deep neural network models trained end-to-end on this dataset.
 
-**CCA**  
+**CCA** <a name="cca"></a>   
 
 CCA finds the projection space that maximizes the correlation between two datasets. The mathematical formulation is given below:  
 
 ![alt text](https://drive.google.com/uc?id=18kxhRV0rjUCexcnqO2fJ6rqeFFUhPEbj "CCA")
 
-**CCA for more than two datasets: Generalized CCA (GCCA) and Multiset CCA (MCCA)**  
+**CCA for more than two datasets: Generalized CCA (GCCA) and Multiset CCA (MCCA)** <a name="gcca"></a>  
 
 ![alt text](https://drive.google.com/uc?id=1ugz2QR-TU7g5ptTpuEmIipWmqXQsBv5l "CCA")
