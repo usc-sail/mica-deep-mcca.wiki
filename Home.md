@@ -3,8 +3,8 @@
 #### Table of contents
 1. [Introduction to CCA, GCCA and MCCA](#intro)  
     i. [Summary](#summary)  
-    i. [CCA](#cca)  
-    i. [CCA for multiple datasets](#gcca)  
+    ii. [CCA](#cca)  
+    iii. [CCA for multiple datasets](#gcca)  
 2. [Proposed method: Deep MCCA](#dMCCA)  
 2. [Peformance Evaluatation : Affinity measures](#aff)  
 3. [Synthetic data experiments](#synth)  
