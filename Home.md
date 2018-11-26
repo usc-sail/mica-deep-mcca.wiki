@@ -12,3 +12,9 @@
     i. [Baseline methods](#baseline)  
     ii. [Noisy MNIST - Latin script](#latin)  
     ii. [Noisy MNIST - Bangla script](#bangla)  
+----------
+
+
+Introduction - Canonical correlation variants : CCA, GCCA and MCCA <a name="intro"></a>
+----------
+
