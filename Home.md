@@ -17,7 +17,7 @@
 
 Introduction - Canonical correlation variants : CCA, GCCA and MCCA <a name="intro"></a>
 ----------
-Summary  
+**Summary**  
 
 We propose Deep Multiset Canonical Correlation Analysis (dMCCA) as an extension to representation learning using CCA when the underlying signal is observed across multiple (more than two) modalities. 
 We use deep learning framework to learn non-linear transformations from different modalities to a shared subspace such that the representations maximize the ratio of between- and within-modality covariance of the observations. 
