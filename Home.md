@@ -30,3 +30,7 @@ Performance evaluation on noisy handwritten datasets shows that our model outper
 CCA finds the projection space that maximizes the correlation between two datasets. The mathematical formulation is given below:  
 
 ![alt text](https://drive.google.com/uc?id=18kxhRV0rjUCexcnqO2fJ6rqeFFUhPEbj "CCA")
+
+**CCA for more than two datasets: Generalized CCA (GCCA) and Multiset CCA (MCCA)**  
+
+![alt text](https://drive.google.com/uc?id=1ugz2QR-TU7g5ptTpuEmIipWmqXQsBv5l "CCA")
