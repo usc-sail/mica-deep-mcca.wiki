@@ -17,4 +17,4 @@
 
 Introduction - Canonical correlation variants : CCA, GCCA and MCCA <a name="intro"></a>
 ----------
-
+$\beta$ $\infty$
