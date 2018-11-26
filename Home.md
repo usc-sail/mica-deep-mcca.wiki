@@ -34,13 +34,19 @@ CCA finds the projection space that maximizes the correlation between two datase
 
 ![alt text](https://drive.google.com/uc?id=18kxhRV0rjUCexcnqO2fJ6rqeFFUhPEbj "CCA")
 
-**CCA for more than two datasets: Generalized CCA (GCCA) and Multiset CCA (MCCA)** <a name="gcca"></a>  
+**CCA for more than two datasets** <a name="gcca"></a>  
 
+**Generalized CCA (GCCA)**  
+  
 ![alt text](https://drive.google.com/uc?id=1ugz2QR-TU7g5ptTpuEmIipWmqXQsBv5l "CCA")
 
+**Multiset CCA (MCCA)**  
+
+![alt text](https://drive.google.com/uc?id=1ZCTGrt1aJnoXTI1eTtERGipmaMEIdTr8 "CCA")
 
 Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 ----------
 
 ![drawing](https://docs.google.com/drawings/d/1vn5ZVGcK6NFtNPUuWeo1O11g8p_UhwPe6UasKOwJStk/export/png)
 
+https://drive.google.com/file/d/1ZCTGrt1aJnoXTI1eTtERGipmaMEIdTr8/view?usp=sharing
