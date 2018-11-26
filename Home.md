@@ -8,12 +8,12 @@
 2. [Proposed method: Deep MCCA](#dmcca)  
     i. [Formulation](#formulation)  
     ii. [Algorithm](#algo)  
-2. [Peformance Evaluatation : Affinity measures](#aff)  
-3. [Synthetic data experiments](#synth)  
+3. [Performance Evaluation : Affinity measures](#aff)  
+4. [Synthetic data experiments](#synth)  
     i. [Data generation](#gendata)  
     ii. [Effect of batch size and embedding dimensions](#effect)  
     iii. [Comparison with a supervised DNN model](#dnn1)  
-3. [Real world data experiments](#data)  
+5. [Real world data experiments](#data)  
     i. [Baseline methods](#baseline)  
     ii. [Noisy MNIST - Latin script](#latin)  
     iii. [Noisy MNIST - Bangla script](#bangla)  
@@ -58,3 +58,9 @@ Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 **dMCCA Algorithm** <a name="algo"></a>  
 
 ![alt text](https://drive.google.com/uc?id=1sZ9Sf5-tmhuHJC4seLCGv4ggGXNLOLPX "CCA")
+
+
+Performance Evaluation : Affinity measures <a name="aff"></a>   
+----------
+
+![drawing](https://docs.google.com/drawings/d/1rG4zJp5uv7Vi62O7_Yo-3bNR50K0uDTjkV6wP1cLMjM/export/png)
