@@ -10,11 +10,11 @@
 3. [Synthetic data experiments](#synth)  
     i. [Data generation](#gendata)  
     ii. [Effect of batch size and embedding dimensions](#effect)  
-    ii. [Comparison with a supervised DNN model](#dnn1)  
+    iii. [Comparison with a supervised DNN model](#dnn1)  
 3. [Real world data experiments](#data)  
     i. [Baseline methods](#baseline)  
     ii. [Noisy MNIST - Latin script](#latin)  
-    ii. [Noisy MNIST - Bangla script](#bangla)  
+    iii. [Noisy MNIST - Bangla script](#bangla)  
 ----------
 
 
