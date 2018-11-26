@@ -42,5 +42,5 @@ CCA finds the projection space that maximizes the correlation between two datase
 Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 ----------
 
-![alt text](https://drive.google.com/uc?id=1TBY-2uqvydMEpvMboRQdHAOnbsyWAc4v "CCA")
+![drawing](https://docs.google.com/drawings/d/1vn5ZVGcK6NFtNPUuWeo1O11g8p_UhwPe6UasKOwJStk/export/png)
 
