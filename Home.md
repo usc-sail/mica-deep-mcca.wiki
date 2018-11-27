@@ -109,6 +109,11 @@ Real world data experiments <a name="data"></a>
 
 ![alt text](https://drive.google.com/uc?id=1IorjM1d42X-_wS-x45c3lKtPNRLNfk_F "CCA")
 
+**Clustering performance**  
+
+![alt text](https://drive.google.com/uc?id=1NKO6IvcguaoUogOf2iIRzR2rHrZOGLli_o-kmEGtQvE "CCA")
+
+
 **Noisy MNIST - Bangla script** <a name="bangla"></a>  
 
 **Dataset - 3 modalities**  
