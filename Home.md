@@ -17,6 +17,7 @@
     i. [Baseline methods](#baseline)  
     ii. [Noisy MNIST - Latin script](#latin)  
     iii. [Noisy MNIST - Bangla script](#bangla)  
+    iv. [Cross-dataset - Train on MNIST, test on Bangla](#cross)  
 ----------
 
 e
@@ -90,3 +91,10 @@ We compared the performance of our system with an empirical upper-bound obtained
 As shown in Table below, and as expected -- the R_a measure for our system is lower than the supervised system. However, the affinity between the modalities for the embeddings from dMCCA is higher than that of the supervised system. This is perhaps the benefit of modelling the between-set covariance over just minimizing the reconstruction error that is common to many deep representation learning methods, as well as DGCCA.
 
 ![drawing](https://docs.google.com/drawings/d/1HCRBcJA09SHq9ayCy7P4OyX7CT43tHl4ziMR3sYbJGc/export/png)
+
+Real world data experiments <a name="data"></a>  
+----------
+
+** Baseline Experiments** <a name="baseline"></a>  
+
+![alt text](https://drive.google.com/uc?id=1vH1xCfwL9LaHQ8tlY7L0wLgRfBmh3L7U "CCA")
