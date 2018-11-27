@@ -83,3 +83,7 @@ Figure above shows the reconstruction affinity measure R_a and the inter-set aff
 Notice that the maximum R_a is achieved for the embedding dimension of 10 (which is the number of correlated components used to generate the data) indicating that the dMCCA retains some notion of the ambient dimension for maximizing correlation between modalities.
 The R_s measure consistently decreased with increasing embedding dimension.
 Because we estimate covariances in the loss function and use SGD with mini-batches for optimization, we also examine the performance with varying batch sizes. As shown in figure above a mini-batch size greater than 400 gives consistent results. Additionally, these measures were comparable when we used tanh activation function for the layers.
+
+**Comparison with a supervised DNN model** <a name="dnn1"></a>  
+
+![drawing](https://docs.google.com/drawings/d/1HCRBcJA09SHq9ayCy7P4OyX7CT43tHl4ziMR3sYbJGc/export/png)
