@@ -111,7 +111,7 @@ Real world data experiments <a name="data"></a>
 
 **Clustering performance**  
 
-![alt text](https://drive.google.com/uc?id=1NKO6IvcguaoUogOf2iIRzR2rHrZOGLli_o-kmEGtQvE "CCA")
+![drawing](https://docs.google.com/drawings/d/1NKO6IvcguaoUogOf2iIRzR2rHrZOGLli_o-kmEGtQvE/export/png)
 
 
 **Noisy MNIST - Bangla script** <a name="bangla"></a>  
