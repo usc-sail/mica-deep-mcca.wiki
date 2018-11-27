@@ -95,6 +95,6 @@ As shown in Table below, and as expected -- the R_a measure for our system is lo
 Real world data experiments <a name="data"></a>  
 ----------
 
-** Baseline Experiments** <a name="baseline"></a>  
+**Baseline Experiments** <a name="baseline"></a>  
 
-![alt text](https://drive.google.com/uc?id=1vH1xCfwL9LaHQ8tlY7L0wLgRfBmh3L7U "CCA")
+![alt text](https://drive.google.com/uc?id=1ygWpwp-7i0vlYn1vpDtRrHPxXe6IVMuk "CCA")
