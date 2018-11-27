@@ -86,4 +86,7 @@ Because we estimate covariances in the loss function and use SGD with mini-batch
 
 **Comparison with a supervised DNN model** <a name="dnn1"></a>  
 
+We compared the performance of our system with an empirical upper-bound obtained by training a DNN to reconstruct the source signals from the input observations. 
+As shown in Table below, and as expected -- the R_a measure for our system is lower than the supervised system. However, the affinity between the modalities for the embeddings from dMCCA is higher than that of the supervised system. This is perhaps the benefit of modelling the between-set covariance over just minimizing the reconstruction error that is common to many deep representation learning methods, as well as DGCCA.
+
 ![drawing](https://docs.google.com/drawings/d/1HCRBcJA09SHq9ayCy7P4OyX7CT43tHl4ziMR3sYbJGc/export/png)
