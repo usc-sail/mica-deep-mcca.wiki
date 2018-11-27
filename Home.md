@@ -128,4 +128,4 @@ Real world data experiments <a name="data"></a>
 
 Because the noise types in NMNIST and Bangla digits are similar, we test the performance evaluation for a classification task on the model trained with NMNIST, but evaluate on Bangla digits.
 
-![alt text](https://drive.google.com/uc?id=1EkOq4Ht7i2O4krBgobBOP53pRtJmoneo "CCA")
+![alt text](https://drive.google.com/uc?id=1zSvzMGe8KH13B2Nr7RKByeAQaogVq12f "CCA")
