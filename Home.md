@@ -109,4 +109,13 @@ Real world data experiments <a name="data"></a>
 
 ![alt text](https://drive.google.com/uc?id=1IorjM1d42X-_wS-x45c3lKtPNRLNfk_F "CCA")
 
-**Baseline Experiments** <a name="baseline"></a>  
+**Noisy MNIST - Bangla script** <a name="bangla"></a>  
+
+**Dataset - 3 modalities**  
+
+![drawing](https://docs.google.com/drawings/d/1TSXtE2RD2dlt0Y0nvK62fGNH7tQ7PXX1weXUfNWTr3U/export/png)
+
+**Performance Comparison**  
+
+![alt text](https://drive.google.com/uc?id=1IorjM1d42X-_wS-x45c3lKtPNRLNfk_F "CCA")
+
