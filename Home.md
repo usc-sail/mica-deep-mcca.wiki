@@ -117,5 +117,4 @@ Real world data experiments <a name="data"></a>
 
 **Performance Comparison**  
 
-![alt text](https://drive.google.com/uc?id=1IorjM1d42X-_wS-x45c3lKtPNRLNfk_F "CCA")
-
+![alt text](https://drive.google.com/uc?id=1zBjnl_5kXlyB2i9VqYte7_dFMT9tDXbg "CCA")
