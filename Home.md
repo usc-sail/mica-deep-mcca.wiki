@@ -98,3 +98,15 @@ Real world data experiments <a name="data"></a>
 **Baseline Experiments** <a name="baseline"></a>  
 
 ![alt text](https://drive.google.com/uc?id=1ygWpwp-7i0vlYn1vpDtRrHPxXe6IVMuk "CCA")
+
+**Noisy MNIST** <a name="latin"></a>  
+ 
+**Dataset - 3 modalities**  
+
+![drawing](https://docs.google.com/drawings/d/1b0nZju0T-cVKLt3N3U_7v1up3rRgm5eD1o5os5ooSPY/export/png)
+
+**Performance Comparison**  
+
+![alt text](https://drive.google.com/uc?id=1IorjM1d42X-_wS-x45c3lKtPNRLNfk_F "CCA")
+
+**Baseline Experiments** <a name="baseline"></a>  
