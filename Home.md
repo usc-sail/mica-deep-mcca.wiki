@@ -118,3 +118,9 @@ Real world data experiments <a name="data"></a>
 **Performance Comparison**  
 
 ![alt text](https://drive.google.com/uc?id=1zBjnl_5kXlyB2i9VqYte7_dFMT9tDXbg "CCA")
+
+**Cross-data generalizability - Train on MNIST, test on Bangla** <a name="cross"></a>  
+
+Because the noise types in NMNIST and Bangla digits are similar, we test the performance evaluation for a classification task on the model trained with NMNIST, but evaluate on Bangla digits.
+
+![alt text](https://drive.google.com/uc?id=1EkOq4Ht7i2O4krBgobBOP53pRtJmoneo "CCA")
