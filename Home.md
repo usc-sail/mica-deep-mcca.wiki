@@ -20,7 +20,6 @@
     iv. [Cross-dataset - Train on MNIST, test on Bangla](#cross)  
 ----------
 
-e
 Introduction - Canonical correlation variants : CCA, GCCA and MCCA <a name="intro"></a>
 ----------
 **Summary** <a name="summary"></a>  
