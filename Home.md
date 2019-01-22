@@ -36,19 +36,15 @@ CCA finds the projection space that maximizes the correlation between two datase
 
 ![drawing](https://docs.google.com/drawings/d/1kB7OZHTzMZuzqkNFCGyrzXDk35FMVYF76dL8XiivKso/export/png)
 
-Proposed method : Deep Multiset CCA <a name="dmcca"></a>
+Proposed method : Deep Multiset CCA : formulation and pseudocode <a name="dmcca"></a>
 ----------
 
 ![drawing](https://docs.google.com/drawings/d/1vn5ZVGcK6NFtNPUuWeo1O11g8p_UhwPe6UasKOwJStk/export/png)
 
 **Deep MCCA formulation** <a name="formulation"></a>  
+
 ![drawing](https://docs.google.com/drawings/d/14St0iT0czQg0pdW3QaafMMqoxV5Rr_trChlUSxclSnA/export/png)
 
-![alt text](https://drive.google.com/uc?id=16jcHIfdnM_pwa4jlgqZCrnkOvthan0k- "CCA")
-
-**dMCCA Algorithm** <a name="algo"></a>  
-
-![alt text](https://drive.google.com/uc?id=1sZ9Sf5-tmhuHJC4seLCGv4ggGXNLOLPX "CCA")
 
 
 Performance Evaluation : Affinity measures <a name="aff"></a>   
