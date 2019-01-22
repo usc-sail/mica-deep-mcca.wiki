@@ -30,21 +30,11 @@ Unlike linear discriminant analysis, we do not need class information to learn t
 Using synthetic data experiments, we show that dMCCA can effectively recover the common signal across the different modalities corrupted by multiplicative and additive noise. We also analyze the sensitivity of our model to recover the correlated components with respect to mini-batch size and dimension of the embeddings.
 Performance evaluation on noisy handwritten datasets shows that our model outperforms other CCA-based approaches and is comparable to deep neural network models trained end-to-end on this dataset.
 
-**CCA** <a name="cca"></a>   
+**CCA, Generalized CCA and Multiset CCA** <a name="cca"></a>   
 
-CCA finds the projection space that maximizes the correlation between two datasets. The mathematical formulation is given below:  
+CCA finds the projection space that maximizes the correlation between two datasets. Its mathematical formulation and prevalent extensions to it are described below:  
 
-![alt text](https://drive.google.com/uc?id=18kxhRV0rjUCexcnqO2fJ6rqeFFUhPEbj "CCA")
-
-**CCA for more than two datasets** <a name="gcca"></a>  
-
-**Generalized CCA (GCCA)**  
-  
-![alt text](https://drive.google.com/uc?id=1ugz2QR-TU7g5ptTpuEmIipWmqXQsBv5l "CCA")
-
-**Multiset CCA (MCCA)**  
-
-![alt text](https://drive.google.com/uc?id=1ZCTGrt1aJnoXTI1eTtERGipmaMEIdTr8 "CCA")
+![drawing](https://docs.google.com/drawings/d/1kB7OZHTzMZuzqkNFCGyrzXDk35FMVYF76dL8XiivKso/export/png)
 
 Proposed method : Deep Multiset CCA <a name="dmcca"></a>
 ----------
